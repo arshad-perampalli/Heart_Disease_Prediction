@@ -2,13 +2,8 @@
 
 This project leverages machine learning to predict the presence of heart disease using patient health data. Built with Python and Streamlit, it provides an interactive web app for users to enter medical parameters and receive a heart disease risk prediction, alongside detailed model performance metrics.
 
-## 🚀 Live Demo
-
-Try the deployed application here:
 
 🔗 Live Demo  **[Heart Disease Prediction – Live Application](https://heartdiseaseprediction123a.streamlit.app/)**
-
----
 
 ---
 
